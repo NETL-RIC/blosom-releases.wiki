@@ -6,8 +6,8 @@ Here are a few topics that may be useful for folks who are trying to get the mos
 
 **BLOSOM does not require any environment variables to be set.** However, a few are supported to add some flexibility for the hosting environment.
 
-* `DLSM_ROOTDIR`: Points to the directory where the *layers*, *Help*, and *gdal-local* directories are located. The default value is the current working directory.
-* `BLSM_TEMPDIR`: Currently unused, but reserved for future use. This variable can be used to point to a directory where BLOSOM can place its temp/scratch directory. The current version does not utilize temp files, but this will likely change in the future.
+* `BLOSOM_ROOTDIR`: Points to the directory where the *layers*, *Help*, and *gdal-local* directories are located. The default value is the current working directory.
+* `BLOSOM_TEMPDIR`: Currently unused, but reserved for future use. This variable can be used to point to a directory where BLOSOM can place its temp/scratch directory. The current version does not utilize temp files, but this will likely change in the future.
 
 ## Command line arguments
 
